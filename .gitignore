@@ -1,0 +1,12 @@
+build/
+*.vvp
+*.vcd
+*.log
+*.jou
+# Vivado
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+.Xil/
